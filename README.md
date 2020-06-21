@@ -1,4 +1,4 @@
-## Give a Star! :star:
+﻿## Give a Star! :star:
 If you like this project, learn something or you are using it in your applications, please give it a star. Thanks!
 
 # CQRS Fundamentals
@@ -14,5 +14,6 @@ that I wrote, in persian.
 
 | CQRS Fundamentals |
 | ------------|
-| [![](img/CQRSFundamentals.jpg)](https://github.com/H-Amini/CQRSFundamentals/raw/master/CQRSFundamentals.pdf) | [![](img/CQRSFundamentals.png)](https://aka.ms/dockerlifecycleebook) | [![](img/aspnetcover.png)](https://github.com/H-Amini/CQRSFundamentals/raw/master/CQRSFundamentals.pdf) |
+| [![](img/CQRSFundamentals.jpg)](https://github.com/H-Amini/CQRSFundamentals/raw/master/CQRSFundamentals.pdf) | [![](img/CQRSFundamentals.jpg)](https://aka.ms/dockerlifecycleebook) | [![](img/CQRSFundamentals.jpg)](https://github.com/H-Amini/CQRSFundamentals/raw/master/CQRSFundamentals.pdf) |
 | <sup> <a href='https://github.com/H-Amini/CQRSFundamentals/raw/master/CQRSFundamentals.pdf'>**Download .PDF**</a> </sup>  
+
