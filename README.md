@@ -9,9 +9,9 @@ Repository contact: [Hossein Amini on LinkedIn](https://www.linkedin.com/in/hoss
 
 This book details how to use CQRS to Enterprise real world application in [.NET Core](https://www.microsoft.com/net) applications.
 
-[Download the CQRS Fundamentals PDF (Persian)](https://raw.githubusercontent.com/H-Amini/CQRSFundamentals/refs/heads/master/CQRSFundamentals.pdf)
+## Persian CQRS guide by Hossein Amini
 
-The PDF retains the book's original cover and author credits; the image below is the repository preview.
+[Read the new guide](docs/CQRS-Guide.fa.md) · [Download the guide (PDF)](https://raw.githubusercontent.com/H-Amini/CQRSFundamentals/refs/heads/master/docs/CQRS-Guide.fa.pdf)
 
-[![CQRS Fundamentals repository preview](img/CQRSFundamentals.jpg)](https://raw.githubusercontent.com/H-Amini/CQRSFundamentals/refs/heads/master/CQRSFundamentals.pdf)
+This guide is separate from the [original Persian book (PDF)](https://raw.githubusercontent.com/H-Amini/CQRSFundamentals/refs/heads/master/CQRSFundamentals.pdf), which retains its original authors and cover.
 
