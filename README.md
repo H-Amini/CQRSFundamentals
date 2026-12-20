@@ -4,8 +4,10 @@ If you like this project, learn something or you are using it in your applicatio
 # CQRS Fundamentals
 
 Welcome to the Git repo that is associated with the book
-**[CQRS Fundamentals](https://github.com/H-Amini/)**
-published by [LinkedIn](https://www.linkedin.com/in/zahrabayat/).
+**[CQRS Fundamentals](https://github.com/H-Amini/)**.
+
+Repository contact: [Hossein Amini on LinkedIn](https://www.linkedin.com/in/hossein-amini76/).
+
 This book details how to use CQRS to Enterprise real world application in [.NET Core](https://www.microsoft.com/net) applications.
 
 This Git repo contains all the code in the book, plus an
